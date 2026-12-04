@@ -97,7 +97,7 @@ require_once "../../backend/security/user_check.php";
 
   <!-- 3. MENU: sidebar on a computer, bar at the bottom on a tablet or phone (same in every page) -->
   <nav class="sidebar" aria-label="Dashboard">
-    <a href="index.html" class="active" aria-current="page">
+    <a href="index.php" class="active" aria-current="page">
       <svg viewBox="0 0 24 24">
         <path d="M5 21V4M5 4h11l-2 4 2 4H5" />
       </svg>
@@ -131,6 +131,13 @@ require_once "../../backend/security/user_check.php";
       </svg>
       Leaderboard
     </a>
+            <a href="profile.php">
+            <svg viewBox="0 0 24 24">
+                <circle cx="12" cy="8" r="4" />
+                <path d="M4 21c0-4 4-7 8-7s8 3 8 7" />
+            </svg>
+            Profile
+        </a>
   </nav>
 
   <main class="main">
