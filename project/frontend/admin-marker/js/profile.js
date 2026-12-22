@@ -16,7 +16,7 @@ const success = params.get("success");
 const error = params.get("error");
 
 if (success === "updated") {
-    alert("Profile updated successfully");
+    showToast("Profile updated successfully");
 }
 
 if (error) {
@@ -29,7 +29,7 @@ if (error) {
     };
 
     if (error_message[error]) {
-        alert(error_message[error]);
+        showToast(error_message[error]);
     }
 }
 

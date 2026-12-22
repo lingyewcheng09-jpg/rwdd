@@ -105,19 +105,28 @@ function openUpdateAchievementDialog(id){
 // ===========================
 // delete
 // =================================
-function openDeleteAchievementDialog(id){
+const deleteDialog = $("deleteDialog");
 
+function openDeleteAchievementDialog(id){
     const achievement = findAchievement(id);
 
     if (!achievement){
         return;
     }
 
-    if (!confirm(`Delete achievement "${achievement.achievement_name}"?`)) return;
- 
+    $("deleteMessage").textContent =
+    `Are you sure you want to delete "${achievement.achievement_name}"?`;
+
     $("deleteAchievementId").value = achievement.achievement_id;
-    $("deleteForm").submit()
+
+    deleteDialog.showModal();
 }
+
+$("cancelDelete").onclick = () =>deleteDialog.close();
+
+$("confirmDelete").onclick = () => {
+    $("deleteForm").submit();
+};
 
 
 // ===========================

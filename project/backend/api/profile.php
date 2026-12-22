@@ -72,7 +72,7 @@ switch ($method) {
             exit;
         }
 
-        if ($controllers->checkExistingUser($email, $tp_number, $user_id)) {
+        if ($controllers->checkExistingUser($email, $user_id)) {
             header("Location: " . $profilePage . "?error=already_used");
             exit;
         }

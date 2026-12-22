@@ -51,6 +51,12 @@ class ChallengeController
 
     public function deleteChallenge(int $challenge_id)
     {
+        // 1. delete the submissions for this challenge
+        $stmt = mysqli_prepare($this->conn, "DELETE FROM submissions WHERE challenge_id = ?");
+        mysqli_stmt_bind_param($stmt, "i", $challenge_id);
+        mysqli_stmt_execute($stmt);
+
+        // 2. delete the challenge
         $stmt = mysqli_prepare($this->conn, "DELETE FROM challenges WHERE challenge_id = ?");
         mysqli_stmt_bind_param($stmt, "i", $challenge_id);
         if (!mysqli_stmt_execute($stmt)) {

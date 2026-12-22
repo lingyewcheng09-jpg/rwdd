@@ -17,13 +17,13 @@ require_once "../../backend/security/admin_check.php";
     href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap"
     rel="stylesheet" />
   <link rel="stylesheet" href="css/profile.css?v=3" />
-  <title>Profile</title>
+  <title>Profile | Fun Collectorss</title>
 </head>
 
 <body>
 
   <header class="topbar">
-    <a href="index.html" class="brand">
+    <a href="index.php" class="brand">
       <span class="logo">
         <img src="../images/logo.jpeg" alt="Fun Collectors Logo" />
       </span>
@@ -31,23 +31,23 @@ require_once "../../backend/security/admin_check.php";
     </a>
 
     <div class="top-right">
-      <button class="icon-btn" id="bellBtn" aria-label="Notifications">
-        <img src="../images/notification.jpeg" alt="Notifications" />
-      </button>
-    </div>
+      <span class="points-pill" title="Points to spend">
+        <img src="../images/points.png" alt="Points">
+        <p>Points to Spend</p>
+        <span id="ptsText">0</span>
+      </span>
 
-    <div class="user-wrap">
-      <button
-        class="user"
-        id="userBtn"
-        aria-haspopup="true"
-        aria-expanded="false">
-        <img src="../images/logo.jpeg" alt="Profile picture" />
-      </button>
-
-      <div class="menu" id="userMenu" hidden>
-        <div class="menu-info"><b id="menuRank"></b></div>
-        <a href="../auth/index.html">Log Out</a>
+      <div class="user-wrap">
+        <button class="user" id="userBtn" aria-haspopup="true" aria-expanded="false">
+          <span class="avatar"><span id="userInitial"></span><img id="userPic" alt="Profile picture" onerror="this.remove()" /></span>
+          <span class="user-name" id="userName">Loading...</span>
+          <img src="../images/dropdown.png" alt="Drop Down Menu">
+        </button>
+        <div class="menu" id="userMenu" hidden>
+          <div class="menu-info"><b id="menuRank"></b><span class="muted" id="menuPts"></span></div>
+          <!-- BACKEND: the logout should also end the session -->
+          <a href="../auth/index.html">Log out</a>
+        </div>
       </div>
     </div>
   </header>
@@ -61,7 +61,7 @@ require_once "../../backend/security/admin_check.php";
     <a href="leaderboard.php"><img
         src="../images/leaderboard.png"
         alt="Reviews Submission" />Leaderboard</a>
-    <a href="history.html"><img src="../images/history.png" alt="Reviews Submission" />History</a>
+    <a href="history.php"><img src="../images/history.png" alt="Reviews Submission" />History</a>
     <br />
     <br />
     <p>Management</p>
@@ -69,7 +69,7 @@ require_once "../../backend/security/admin_check.php";
       Management</a>
     <a href="challenges.php"><img src="../images/challenge.png" alt="Reviews Submission" />Challenges
       Management</a>
-    <a href="badges.php"><img src="../images/badge.png" alt="Reviews Submission" />Achievement
+    <a href="achievement.php"><img src="../images/badge.png" alt="Reviews Submission" />Achievement
       Management</a>
 
     <a href="rewards.php"><img src="../images/reward.png" alt="Reviews Submission" />Reward

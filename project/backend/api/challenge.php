@@ -107,9 +107,9 @@ switch ($method) {
                 $result = $controllers->joinChallenge($user_id, $id); // initial form submission
 
                 if ($result === false) {
-                    goBack("../../frontend/user/challenges.php?error=join_failed");
+                    goBack("../../frontend/user/index.php?error=join_failed");
                 } else {
-                    goBack("../../frontend/user/challenges.php?success=joined");
+                    goBack("../../frontend/user/index.php?success=joined");
                 }
 
                 exit;

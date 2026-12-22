@@ -43,7 +43,6 @@ function renderRewards() {
               <h3>${item.reward_item}</h3>
               <p class="muted">ID: ${item.reward_id}</p>
               <p>${item.description}</p>
-              <p class="muted">Cost: ${item.points_cost} points</p>
               <p><b>Redeemed</b></p>
             </article>`).join("")
         : '<p class="muted">No rewards redeemed yet.</p>';
@@ -60,8 +59,7 @@ function renderRewards() {
               <p class="muted">ID: ${item.reward_id}</p>
               <p>${item.description}</p>
               <p class="muted">Cost: ${item.points_cost} points</p>
-              <p class="muted">Stock: ${item.stock}</p>
-              <button type="button" class="btn" data-unlock="${Number(item.reward_id)}">
+              <button type="button" class="btn " data-unlock="${Number(item.reward_id)}">
                 Redeem
               </button>
             </article>`).join("")

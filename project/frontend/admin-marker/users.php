@@ -18,7 +18,7 @@ require_once "../../backend/security/admin_check.php";
     href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap"
     rel="stylesheet" />
   <link rel="stylesheet" href="css/users.css" />
-  <title>Users</title>
+  <title>Users | Fun Collectorss</title>
 </head>
 
 <body>

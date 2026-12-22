@@ -439,8 +439,8 @@ require_once "../../backend/security/admin_check.php";
 
     <dialog id="deleteDialog">
       <div class="dialog-content">
-        <h2>Delete User?</h2>
-        <p id="deleteMessage">Are you sure you want to delete this user?</p>
+        <h2>Delete Challenges?</h2>
+        <p id="deleteMessage">Are you sure you want to delete this challenge?</p>
 
         <div class="dialog-actions">
           <button type="button" class="btn btn-ghost" id="cancelDelete">

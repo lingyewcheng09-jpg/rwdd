@@ -220,6 +220,23 @@ require_once __DIR__ . "/../../backend/security/csrf.php";
       </div>
     </dialog>
 
+    <dialog id="deleteDialog">
+      <div class="dialog-content">
+        <h2>Delete Achievement?</h2>
+        <p id="deleteMessage">Are you sure you want to delete this achievement?</p>
+
+        <div class="dialog-actions">
+          <button type="button" class="btn btn-ghost" id="cancelDelete">
+            Cancel
+          </button>
+
+          <button type="button" class="btn btn-danger" id="confirmDelete">
+            Yes, Delete
+          </button>
+        </div>
+      </div>
+    </dialog>
+
     <!-- hidden form for delete -->
     <form action="../../backend/api/achievement.php" method="POST" id="deleteForm">
       <input type="hidden" name="_method" value="DELETE">

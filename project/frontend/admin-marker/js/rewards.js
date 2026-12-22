@@ -108,6 +108,8 @@ function openUpdateRewardDialog(id){
 // ===========================
 // delete
 // =================================
+const deleteDialog = $("deleteDialog");
+
 function openDeleteRewardDialog(id){
     const reward = findReward(id);
 
@@ -116,7 +118,7 @@ function openDeleteRewardDialog(id){
     }
 
     $("deleteMessage").textContent =
-        `Are you sure you want to delete "${reward.item_name}"?`;
+    `Are you sure you want to delete "${reward.reward_item}"?`;
 
     $("deleteRewardId").value = reward.reward_id;
 

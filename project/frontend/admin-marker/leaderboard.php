@@ -19,7 +19,7 @@ require_once "../../backend/security/admin_check.php";
     href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap"
     rel="stylesheet" />
   <link rel="stylesheet" href="css/leaderboard.css" />
-  <title>History</title>
+  <title>Leaderboard | Fun Collectorss</title>
 </head>
 
 <body>
@@ -109,27 +109,27 @@ require_once "../../backend/security/admin_check.php";
         <div class="track" id="track">
 
           <div class="item active">
-            <img src="../images/lee.jpeg" alt="Seed" />
+            <img src="../images/seed.png" alt="Seed" />
             <p>Seed</p>
             <p>0-99</p>
           </div>
           <div class="item">
-            <img src="../images/lee.jpeg" alt="Sprout" />
+            <img src="../images/sprout.png" alt="Sprout" />
             <p>Sprout</p>
             <p>100-499</p>
           </div>
           <div class="item">
-            <img src="../images/lee.jpeg" alt="Sapling" />
+            <img src="../images/sampling.png" alt="Sapling" />
             <p>Sapling</p>
             <p>500-999</p>
           </div>
           <div class="item">
-            <img src="../images/lee.jpeg" alt="Tree" />
+            <img src="../images/tree.png" alt="Tree" />
             <p>Tree</p>
             <p>1000-1499</p>
           </div>
           <div class="item">
-            <img src="../images/lee.jpeg" alt="Forest" />
+            <img src="../images/forest.png" alt="Forest" />
             <p>Forest</p>
             <p>1500+</p>
           </div>

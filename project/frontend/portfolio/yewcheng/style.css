@@ -842,3 +842,8 @@ Phone + tablet fixes
         padding: 22px;
     }
 }
+
+/* no dot for the About Me card */
+.timeline-item.left::after {
+    display: none;
+}

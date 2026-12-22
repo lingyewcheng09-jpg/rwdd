@@ -40,12 +40,20 @@ switch ($method) {
 
         $user = new Users($username, $password, $email, $age, $tp_number, $course, "seed", 0, 0, "user");
 
-        $result = $controllers->createUser($user);
+        try {
+            $result = $controllers->createUser($user);
 
-        if ($result > 0) {
-            header("Location: ../../../frontend/admin-marker/users.php?success=created");
-        } else {
-            header("Loction: ../../../frontend/admin-marker/users.php?error=create_failed");
+            if ($result > 0) {
+                header("Location: ../../../frontend/admin-marker/users.php?success=created");
+            } else {
+                header("Location: ../../../frontend/admin-marker/users.php?error=create_failed");
+            }
+        } catch (mysqli_sql_exception $e) {
+            if ($e->getCode() === 1062) {   // 1062 = duplicate entry
+                header("Location: ../../../frontend/admin-marker/users.php?error=duplicate");
+            } else {
+                header("Location: ../../../frontend/admin-marker/users.php?error=create_failed");
+            }
         }
 
         exit;

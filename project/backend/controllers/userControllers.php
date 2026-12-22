@@ -204,10 +204,10 @@ class UserControllers
         mysqli_stmt_execute($stmt);
     }
 
-    public function checkExistingUser(string $email, string $tp_number, int $user_id)
+    public function checkExistingUser(string $email, int $user_id)
     {
-        $stmt = mysqli_prepare($this->conn, "SELECT email, tp_number FROM users WHERE (email = ? OR tp_number = ?) AND user_id != ?");
-        mysqli_stmt_bind_param($stmt, "ssi", $email, $tp_number, $user_id);
+        $stmt = mysqli_prepare($this->conn, "SELECT email, tp_number FROM users WHERE email = ? AND user_id != ?");
+        mysqli_stmt_bind_param($stmt, "si", $email, $user_id);
         mysqli_stmt_execute($stmt);
         $result = mysqli_stmt_get_result($stmt);
 
@@ -235,7 +235,7 @@ class UserControllers
         return mysqli_stmt_affected_rows($stmt);
     }
 
-        public function updateProfilePicture(int $user_id, string $filename)
+    public function updateProfilePicture(int $user_id, string $filename)
     {
         $stmt = mysqli_prepare($this->conn, "UPDATE users SET profile_picture = ? WHERE user_id = ?");
         mysqli_stmt_bind_param($stmt, "si", $filename, $user_id);
@@ -246,6 +246,3 @@ class UserControllers
         return mysqli_stmt_affected_rows($stmt);
     }
 }
-
-
-    

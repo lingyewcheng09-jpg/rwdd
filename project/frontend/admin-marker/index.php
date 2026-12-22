@@ -26,7 +26,7 @@ require_once "../../backend/security/admin_check.php";
     href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap"
     rel="stylesheet" />
 
-  <title>Fun Collectors | Review Submission</title>
+  <title>Review Submission | Fun Collectors</title>
 </head>
 
 <body class="splash-on">

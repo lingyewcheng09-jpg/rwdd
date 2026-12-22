@@ -253,6 +253,7 @@ $("dReject").onclick = () => reviewCurrent("reject");
 // =================================
 // Start
 // =================================
+applySearch(renderReviewTable);
 
 function refreshReview(){
   renderReviewStat();

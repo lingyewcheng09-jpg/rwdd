@@ -193,7 +193,7 @@ require_once "../../backend/security/admin_check.php";
 
     <dialog id="deleteDialog">
       <div class="dialog-content">
-        <h2>Delete User?</h2>
+        <h2>Delete Reward?</h2>
         <p id="deleteMessage">Are you sure you want to delete this reward?</p>
 
         <div class="dialog-actions">
@@ -209,7 +209,7 @@ require_once "../../backend/security/admin_check.php";
     </dialog>
 
     <!-- hidden form for delete -->
-    <form action="../../backend/api//rewards.php" method="POST" id="deleteForm">
+    <form action="../../backend/api/rewards.php" method="POST" id="deleteForm">
       <input type="hidden" name="_method" value="DELETE">
       <input type="hidden" name="id" id="deleteRewardId">
     </form>
