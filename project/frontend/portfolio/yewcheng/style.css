@@ -63,7 +63,9 @@ home page
 
 .header-center{
     justify-self: center;
-
+    font-size: 20px;
+    margin-left: 40px;
+    text-align: center;
 }
 
 .header-right{
@@ -265,6 +267,20 @@ corner
     bottom: 50px;
 }
 
+.background-text {
+    position: absolute;
+    z-index: -1;
+
+    margin-top: -250px;
+    margin-left: -10px;
+    font-size: 515px;
+
+    font-weight: 900px;
+    color: rgba(0, 0, 0, 0.08);
+    white-space: nowrap;
+    pointer-events: none;
+}
+
 .profile{
     position: sticky;
     width: 100%;
@@ -281,7 +297,6 @@ corner
     z-index: 2;
     width: 100vw;
     height: 100vh;
-    mix-blend-mode: multiply;
 }
 .layer {
     position: absolute;
@@ -294,6 +309,7 @@ corner
 .layer--base {
     background-image:
     url("../../images/lingyewcheng.png");
+    background-size: 650px;
 }
 
 /* ============================

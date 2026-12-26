@@ -1694,6 +1694,16 @@ team
     display: block;
     border-radius: 4px;
     transition: transform .4s ease, filter .4s ease;
+    height: auto;
+}
+
+.team img .toohigh{
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    display: block;
+    border-radius: 4px;
+    transition: transform .4s ease, filter .4s ease;
     height: 300px;
 }
 

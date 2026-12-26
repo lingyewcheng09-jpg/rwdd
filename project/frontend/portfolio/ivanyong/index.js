@@ -31,3 +31,11 @@ const clock = document.getElementById('clock');
 setInterval(() => {
     clock.textContent = "UTC+8" + new Date().toLocaleTimeString();
 }, 1000);
+
+const backgroundText = document.getElementById(".background-text");
+
+window.addEventListener("scroll", () => {
+  const progress = Math.min(window.scrollY / window.innerHeight, 1); // 0 to 1
+  backgroundText.style.opacity = 1 - progress * 0.6;
+  backgroundText.style.transform = `scale(${1 - progress * 0.05})`;
+});

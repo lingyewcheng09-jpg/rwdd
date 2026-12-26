@@ -40,12 +40,20 @@ function renderFilters() {
 }
 
 // ===========================
+// search
+// ===========================
+function matchesSearch(c) {             // true if the title or description has the typed text
+    const text = $("search").value.trim().toLowerCase();
+    return `${c.title} ${c.description}`.toLowerCase().includes(text);
+}
+
+// ===========================
 // challenge cards
 // ===========================
 function renderChallenges() {
     const shown = challenges.filter(c =>
         (levelFilter === "all" || c.category === levelFilter) &&
-        matches(c.title, c.description)
+        matchesSearch(c)
     );
 
     $("challenges").innerHTML = shown.map(c => {
@@ -91,6 +99,7 @@ function renderChallenges() {
 function renderMyChallenges() {
 
     const joinedChallenges = challenges.filter(c =>
+        matchesSearch(c) &&
         myChallenges.some(m =>
             Number(m.challenge_id) === Number(c.challenge_id)
         )
@@ -212,6 +221,12 @@ async function submitProof() {          // send the photo with submitChallengePh
 }
 
 /* ---------- 6. EVENTS ---------- */
+
+$("search").addEventListener("input", () => {
+    renderChallenges();
+    renderMyChallenges();
+});
+
 $("challenges").addEventListener("click", event => {
     const button = event.target.closest("[data-submission]");
     if (!button || button.disabled) return;

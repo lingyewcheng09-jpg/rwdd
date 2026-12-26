@@ -4,156 +4,384 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Anton&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <!-- Start Page -->
-    <section id="start-page" class="start-page">
-      <h1>Bryan Yeoh</h1>
-      <h1 id="number">0</h1>
-    </section>
+    <div class="header" id="header">
+      <div class="header-left">
+        <p>Software Engineer</p>
+      </div>
 
-    <!-- Swap Page -->
-    <div id="swap">
-      <div class="band"></div>
-      <div class="band"></div>
-      <div class="band"><h1>Bryan Yeoh</h1></div>
-      <div class="band"></div>
+      <div class="header-center">
+        <p>Bryan yeo Shiuan Rui</p>
+        <p>杨轩叡</p>
+      </div>
+
+      <nav class="header-right" id="header-right">
+        <button
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+        >
+          <img
+            class="icon-white"
+            src="../../images/menu(white).png"
+            alt="Menu"
+          />
+          <img
+            class="icon-black"
+            src="../../images/menu(black).png"
+            alt="Menu"
+          />
+        </button>
+
+        <div class="nav-menu" id="nav-menu">
+          <div class="nav-group">
+            <p>Go Back Home</p>
+            <ul>
+              <li><a href="#profile">Home</a></li>
+            </ul>
+          </div>
+
+          <div class="nav-group">
+            <p>Skills</p>
+            <ul>
+              <li><a href="#skills">Skills</a></li>
+              <li><a href="#project">Projects</a></li>
+            </ul>
+          </div>
+
+          <div class="nav-group">
+            <p>Experience</p>
+            <ul>
+              <li><a href="#competition">Competition</a></li>
+            </ul>
+          </div>
+
+          <div class="nav-group">
+            <p>Contact</p>
+            <ul>
+              <li><a href="01110563778">Contact</a></li>
+              <li><a href="bryanysr03@gmail.com">Email</a></li>
+              <li><a href=" https://github.com/bryanyeosr">Github</a></li>
+              <li><a href=" www.linkedin.com/in/bryan-yeo-399b53453">LinkedIn</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
     </div>
 
     <!-- Profile -->
-    <section class="profile" id="profile">
-      <!-- =====================================================
-       HERO PORTRAIT (hover reveal)
-       Two photos are stacked. The top one is only visible
-       inside a morphing blob shape that follows the mouse.
-       ===================================================== -->
-      <div class="reveal" id="reveal">
-        <!-- Layer 1: the normal photo (always visible) -->
-        <div class="layer layer--base"></div>
 
-        <!-- Layer 2: the photo that appears inside the blob.
-         The clip-path is set inline (not in the CSS file) so the
-         #blobClip reference always resolves correctly. -->
-        <div class="layer layer--top" style="clip-path: url(#blobClip)"></div>
+    <section class="profile" id="profile">
+
+      <div class="background-text">
+        <p>杨轩叡</p>
       </div>
 
-      <!-- =====================================================
-       BLOB SHAPE (invisible helper)
-       The path outline is generated and animated by script.js.
-       ===================================================== -->
-      <svg width="0" height="0" style="position: absolute" aria-hidden="true">
-        <clipPath id="blobClip" clipPathUnits="userSpaceOnUse">
-          <path id="blob" d="" transform="scale(0)" />
-        </clipPath>
-      </svg>
+      <div class="reveal" id="reveal">
+        <div class="layer layer--base"></div>
+      </div>
+      <div class="corner corner-left">
+        <p>Software Engineering Student</p>
+        <p>Bryan Yeo Shiuan Rui</p>
+        <img src="../../images/bryansign.png" alt="Signature" />
+        <hr />
+        <p>Sign By Bryan Yeo Shiuan Rui</p>
+      </div>
+
+      <div class="corner corner-right">
+        <p>From Malaysia</p>
+        <img src="../../images/malaysia.png" alt="Malaysia Flag" />
+        <p id="clock"></p>
+      </div>
     </section>
 
+    <div class="after-profile">
+      <br />
+      <br />
+      <section class="timeline">
+        <p class="section-name">About Me</p>
+        <br />
+        <br />
+
+        <div class="timeline-item left">
+          <div class="timeline-content">
+            <span class="timeline-date">2007 – Present</span>
+            <h3>Bryan Yeo / Software Engineer</h3>
+            <p>
+             I'm Bryan Yeo Shiuan Rui, a Diploma in Information and Communication Technology student specialising in Software Engineering at Asia Pacific University (APU).
+             <br><br>I enjoy building web applications or designing user-friendly websites, and I'm currently learning Python, MySQL and Java.
+             Outside of coding, I'm interested in UI design and photography".<br> 
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item right">
+          <div class="timeline-content">
+            <span class="timeline-date">2022</span>
+            <h3>Self-taught Web Development</h3>
+            <p>Started learning HTML, CSS and JavaScript on my own and built my first small projects.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item right">
+          <div class="timeline-content">
+            <span class="timeline-date">2025</span>
+            <h3>Graduate From Sekolah Tinggi Kota Kinabalu</h3>
+            <p>
+              Completed my secondary education.
+          </div>
+        </div>
+
+        <div class="timeline-item right">
+          <div class="timeline-content">
+            <span class="timeline-date">2025 – Present</span>
+            <h3>Studying at Asia Pacific University</h3>
+            <p>
+              Studying the Diploma of Information and Communication Technology,
+              specialising in Software Engineering in Asia Pacific University.
+            </p>
+          </div>
+        </div>
+      </section>
+    </div>
+
     <!-- Skills (language, education, programming language)-->
+
     <section class="skills" id="skills">
-      <div><h1>Programming Language</h1></div>
-      <p>Python</p>
-      <p>Java</p>
-      <p>Java Script</p>
-      <p>PHP</p>
-      <p>HTML</p>
-      <p>CSS</p>
+      <br />
+      <br />
+      <p class="section-name">Skills</p>
+      <br />
+      <br />
 
-      <div><h1>Framework</h1></div>
-      <p>FastAPI</p>
-      <p>Django</p>
-      <p>React.js</p>
-      <p>Tailwind CSS</p>
-      <p>Spring Boot (learning)</p>
+      <div class="language-list">
+        <hr />
+        <div class="language-row">
+          <span class="language-index">01</span>
+          <h2>Programming Languages</h2>
+          <span class="language-arrow">↗</span>
 
-      <div><h1>Machine Learning && AI Automachine</h1></div>
-      <p>Linear Regression</p>
-      <p>n8n</p>
+          <span class="skills-list"
+            >Python, JavaScript, Java, PHP, C++</span
+          >
+        </div>
+        <hr />
 
-      <div><h1>Communication Language</h1></div>
-      <p>Chinese</p>
-      <p>English</p>
-      <p>Malay</p>
-      <p>Japanense (learning)</p>
+        <div class="language-row">
+          <span class="language-index">02</span>
+          <h2>Frontend Development</h2>
+          <span class="language-arrow">↗</span>
+
+          <span class="skills-list"
+            >HTML 5, CSS 3, JavaScript </span>
+        </div>
+        <hr />
+
+        <div class="language-row">
+          <span class="language-index">03</span>
+          <h2>Backend Development</h2>
+          <span class="language-arrow">↗</span>
+
+          <p class="skills-list">PHP, Python(Flask)</p>
+        </div>
+        <hr />
+
+        <div class="language-row">
+          <span class="language-index">05</span>
+          <h2>Database Management</h2>
+          <span class="language-arrow">↗</span>
+
+          <p class="skills-list">MySQL-SQL (queries, joins) ,
+            <br>Database design (ERD, normalization, data dictionary) ,
+            <br>phpMyAdmin</p>
+        </div>
+        <hr />
+
+        <div class="language-row">
+          <span class="language-index">06</span>
+          <h2>UI/UX Design</h2>
+          <span class="language-arrow">↗</span>
+
+          <p class="skills-list">
+          Figma, Canva, Paint, Draw.io
+          </p>
+        </div>
+        <hr />
+
+        <div class="language-row">
+          <span class="language-index">07</span>
+          <h2>Software Engineering Concepts</h2>
+          <span class="language-arrow">↗</span>
+
+          <p class="skills-list">
+            SDLC, System Design, Waterfall Workflow, Gantt Chart, FlowChart, Wireframing, Prototyping
+          </p>
+        </div>
+        <hr />
+      </div>
+
+        <div class="language-row">
+          <span class="language-index">07</span>
+          <h2>Cloud and Deployments</h2>
+          <span class="language-arrow">↗</span>
+
+          <p class="skills-list">
+          AWS, Google Cloud
+          </p>
+        </div>
+        <hr />
+      </div>
+
     </section>
 
     <!-- Project -->
+
     <section id="project" class="project">
-      <div>
-        <h1>Ticketing System</h1>
-        <p>Allow user to purchase ticket and doing CRUD management in admin</p>
-      </div>
-      <div>
-        <h1>AI-powered-Resume-Analyzer</h1>
-        <p>
-          An AI-powered resume analyzer that evaluates uploaded resumes using
-          AI, identifies areas for improvement, and provides personalized
-          recommendations and suggestions to strengthen the resume.
-        </p>
-      </div>
+      <br />
+      <br />
+      <p class="section-name">Project</p>
+      <br />
+      <br />
+      <div class="project-list">
+        <div class="container">
+          <h1 class="title">GreenHero System</h1>
 
-      <div>
-        <h1>Customer Relational Management</h1>
-        <p>Using</p>
-      </div>
+          <div class="photo">
+            <img src="../../images/GreenHero.png" alt="" />
+          </div>
+          <p class="description">
+            A Figma project of GreenHero System. Green Hero, a surplus-food marketplace designed to reduce food waste by collecting restaurants, bakeries, cafes and grocery stores unsold food
+            ,connecting food businesses with customers through an online platform. 
+          <p class="section">Designing Applications Used</p>
+          <div class="list">
+            <span class="block">Figma</span>
+            <span class="block">Canva</span>
+            <span class="block">Ibis Paint X</span>
+          </div>
 
-      <div>
-        <h1>TradeMind AI</h1>
-        <p>Using</p>
-      </div>
+        </div>
 
-      <div>
-        <h1>Ace Mind AI</h1>
-        <p>Using</p>
-      </div>
+        <div class="container">
+          <h1 class="title">AI-powered-Resume-Analyzer</h1>
 
-      <div>
-        <h1>Counseling Management System</h1>
-        <p>Using</p>
-      </div>
+          <div class="photo">
+            <img src="../../images/resume.png" alt="" />
+          </div>
+          <p class="description">
+            An AI-powered resume analyzer that evaluates uploaded resumes using
+            AI, identifies areas for improvement, and provides personalized
+            recommendations and suggestions to strengthen the resume.
+          </p>
 
-      <div>
-        <h1>TuneAI</h1>
-        <p>Using</p>
-      </div>
+          <p class="section">Languages</p>
+          <div class="list">
+            <span class="block">React.js</span>
+            <span class="block">Artificial Inteligence</span>
+            <span class="block">OpenAI API</span>
+            <span class="block">Puter.js</span>
+            <span class="block">AI API Integration</span>
+          </div>
 
-      <div>
-        <h1>CheckDoc</h1>
-        <p>Using</p>
-      </div>
+          <a
+            class="btn"
+            href="https://github.com/Ivanyong07/AI-powered-Resume-Analyzer"
+            >View on GitHub</a
+          >
+        </div>
 
-      <div>
-        <h1>Market Pilot</h1>
-        <p>Using</p>
-      </div>
+        <div class="container">
+          <h1 class="title">Ace Mind AI</h1>
+
+          <div class="photo">
+            <img src="../../images/ace.png" alt="" />
+          </div>
+          <p class="description">
+            ACE MIND AI — An AI-powered student assistant that predicts exam
+            performance based on students' daily habits and academic behavior,
+            combining machine learning, NLP, LLMs, and external APIs to provide
+            personalized insights and recommendations.
+          </p>
+
+          <p class="section">Languages</p>
+          <div class="list">
+            <span class="block">HTML</span>
+            <span class="block">CSS</span>
+            <span class="block">JavaScript</span>
+            <span class="block">Machine Learning</span>
+            <span class="block">Linear Regression</span>
+            <span class="block">API Integration</span>
+            <span class="block">Django</span>
+            <span class="block">Tailwind CSS</span>
+            <span class="block">MySQL</span>
+          </div>
+
+          <a class="btn" href="https://github.com/Ivanyong07/ACE-MIND-AI"
+            >View on GitHub</a
+          >
+        </div>
+
     </section>
-
-    <!-- Work Experience -->
-    <section id="work-experience" class="work-experience"></section>
 
     <!-- Competition -->
-    <section>
-      <div>
-        <p>UM Hackathon 2026</p>
-      </div>
+    <section class="competition" id="competition">
+      <p class="section-name">Competition</p>
+      <div class="competition-list">
+        <div class="container">
+          <p class="year">2026</p>
+          <p>University Malaya</p>
+          <p>UM Hackathon 2026</p>
+          <hr />
+          <p>Achieved 82th in the competition, having the certification of participation</p>
+        </div>
 
-      <div>
-        <p>Hoobit Hackthon 2026</p>
-      </div>
+        <div class="container">
+          <p class="year">2026</p>
+          <p>Online</p>
+          <p>Google Solution Challenge</p>
+          <hr />
+          <p>Team ByteSprout · Top 100 Finalist
+            Built EcoTrack, a mobile app that helps students log recycling and see their carbon savings, using Flutter, Firebase and Gemini. Addressed UN SDG 12 (Responsible Consumption and Production). 
+            I built the Firebase backend and the user login system.</p>
+        </div>
 
-      <div><p>Next Byte Hackthon 2026</p></div>
-
-      <div><p>Averis X Monash Hackathon 2026</p></div>
-    </section>
+        <div class="container">
+          <p class="year">2025</p>
+          <p>Online</p>
+          <p>Varsity Hackathon 2025 (V HACK, Universiti  Sains Malaysia)</p>
+          <hr />
+          <p>Achieved 94th in the competition</p>
+        </div>
 
     <!-- Footer -->
-    <footer>
-      <p><a href="">GitHub</a></p>
-      <p><a href="">Linkedin</a>></p>
-      <p><a href="">Email</a></p>
-      <p><a href="">Instagram</a></p>
-      <div class="copyright">
-        <p>&copy; 2026 Ivan Yong Pak Theng</p>
+    <footer class="footer">
+      <div class="footer-content">
+        <p class="footer-label">HAVE A PROJECT IN MIND?</p>
+
+        <h2>Let's Connect.</h2>
+
+        <p>Making ideas into beautifull creations.</p>
+
+        <div class="footer-links">
+          <a href=" https://github.com/bryanyeosr">GitHub ↗</a>
+          <a href=" www.linkedin.com/in/bryan-yeo-399b53453">LinkedIn ↗</a>
+          <a href=" bryanysr03@gmail.com">Email ↗</a>
+        </div>
+
+        <p class="footer-signature">Bryan Yeo Shiuan Rui — 2026</p>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Bryan. All Rights Reserved.</p>
+        <p>Designed & Developed by Bryan</p>
       </div>
     </footer>
     <script src="index.js"></script>
