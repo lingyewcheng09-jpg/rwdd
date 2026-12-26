@@ -54,7 +54,6 @@ function renderAchievement() {
               <p class="muted">ID: ${item.achievement_id}</p>
               <p>${item.achievement_description}</p>
               <p class="muted">Requirement: ${item.requirement_value} XP</p>
-              <button type="button" class="btn" data-unlock="${Number(item.achievement_id)}">
               <button type="button" class="btn btn-unlock" data-unlock="${Number(item.achievement_id)}">
                 Unlock
               </button>
