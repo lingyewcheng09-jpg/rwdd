@@ -351,9 +351,10 @@ Timeline about me
 .timeline-item.left {
     left: 0;
     text-align: left;
+    position: sticky;
     align-items: start;
     line-height: 1.8;
-    top: 20px;
+    top: 100px;
 }
 
 .timeline-item.right {
@@ -860,7 +861,7 @@ project container
     width: 100%; /* fill the card */
     height: 160px;
     object-fit: cover; /* crops instead of stretching */
-    border-radius: 6px;v
+    border-radius: 6px;
 }
 
 /* =====================

@@ -67,12 +67,12 @@ function setupMenu(){
 // badge page
 // =========================
 const badges = [
-  { name: "Fun Tin",     src: "images/lee.jpeg" },
-  { name: "Early Bird",  src: "" },
-  { name: "Team Player", src: "" },
-  { name: "Streak",      src: "" },
-  { name: "Explorer",    src: "" },
-  { name: "Night Owl",   src: "" },
+  { name: "Fun Tin",     src: "images/fun tin.png" },
+  { name: "Early Bird",  src: "images/early bird.png" },
+  { name: "Team Player", src: "images/team player.png" },
+  { name: "Streak",      src: "images/streak.png" },
+  { name: "Explorer",    src: "images/explorer.png" },
+  { name: "Night Owl",   src: "images/night owl.png" },
 ];
 
 const wall = document.querySelector(".badge-wall");

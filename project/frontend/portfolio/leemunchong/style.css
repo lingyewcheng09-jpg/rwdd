@@ -9,7 +9,7 @@ body {
     background: #0a0a0a url("../../images/portfolio-background.png") center / cover fixed no-repeat;
     color: black;
     font-family: system-ui, sans-serif;
-}z
+}
 
 html {
     scroll-behavior: smooth;
@@ -276,7 +276,7 @@ corner
 
 .background-text {
     position: absolute;
-    z-index: -1;
+    z-index: -2;
 
     margin-top: -250px;
     margin-left: -10px;
@@ -586,12 +586,19 @@ project container
     width: 100%; /* fill the card */
     height: 160px;
     object-fit: cover; /* crops instead of stretching */
-    border-radius: 6px;v
+    border-radius: 6px;
 }
 
 /* =====================
 Competition
 ======================= */
+.competition {
+    min-height: 100vh;
+    position: relative;
+    z-index: 2;
+    background: #0a0a0a url("../../images/portfolio-background.png") center / cover fixed no-repeat;
+    padding-bottom: 80px;
+}
 
 .photo img {
     width: 100%; /* fill the card */
@@ -606,6 +613,11 @@ Competition
     justify-items: center;
     gap: 25px;
     padding: 50px 0;
+
+}
+
+.competition {
+    color: #d8d8d8;
 }
 
 .competition-list .container {
